@@ -70,6 +70,7 @@ trusting a single score, or a check that cannot actually fail.
 
 ```bash
 python -m pytest -q        # 26 tests: known answers, all stored vectors, and regression tests
+python demo.py             # step-by-step crack of a Vigenère cipher (try: python demo.py lemonade)
 python benchmark.py        # regenerates the results table above
 python make_vectors.py     # regenerates test_vectors/*.json (seed 20261215)
 ```
@@ -86,6 +87,7 @@ cryptolab/corpus.py     original English sample texts
 test_vectors/           fixed key/plaintext/ciphertext sets in JSON
 tests/                  pytest suite
 benchmark.py            success-rate measurements
+demo.py                 step-by-step walkthrough of one attack
 ```
 
 ## Notes
