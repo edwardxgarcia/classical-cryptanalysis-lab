@@ -33,11 +33,11 @@ def run():
         rows.append((n, ok))
     print(f"Exact key recovery over {TRIALS} random trials per cell (seed {SEED})\n")
     names = list(rows[0][1])
-    print("| Cipher | " + " | ".join(f"{n} chars" for n, _ in rows) + " |")
-    print("|---|" + "---|" * len(rows))
+    w = max(len(n) for n in names) + 2
+    print("Cipher".ljust(w) + "".join(f"{n} chars".rjust(12) for n, _ in rows))
+    print("-" * (w + 12 * len(rows)))
     for name in names:
-        print(f"| {name} | " + " | ".join(f"{ok[name]}/{TRIALS}" for _, ok in rows) + " |")
-
+        print(name.ljust(w) + "".join(f"{ok[name]}/{TRIALS}".rjust(12) for _, ok in rows))
 
 if __name__ == "__main__":
     run()
