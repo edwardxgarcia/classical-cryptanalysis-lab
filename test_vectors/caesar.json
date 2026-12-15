@@ -1,0 +1,20 @@
+[
+  {
+    "id": "caesar-0",
+    "plaintext": "Every morning the small bakery on the corner opened its doors before sunrise. The owner believed that fresh bread was the best way to start a day, and the neighbors agreed. People lined up in the cold, talking quietly about the weather, their families, and the news. By eight o'clock the shelves were nearly empty, and the baker would smile, wipe the flour from his hands, and begin again for the afternoon crowd that always came after work.",
+    "key": 12,
+    "ciphertext": "Qhqdk yadzuzs ftq eymxx nmwqdk az ftq oadzqd abqzqp ufe paade nqradq egzdueq. Ftq aizqd nqxuqhqp ftmf rdqet ndqmp ime ftq nqef imk fa efmdf m pmk, mzp ftq zqustnade msdqqp. Bqabxq xuzqp gb uz ftq oaxp, fmxwuzs cguqfxk mnagf ftq iqmftqd, ftqud rmyuxuqe, mzp ftq zqie. Nk qustf a'oxaow ftq etqxhqe iqdq zqmdxk qybfk, mzp ftq nmwqd iagxp eyuxq, iubq ftq rxagd rday tue tmzpe, mzp nqsuz msmuz rad ftq mrfqdzaaz odaip ftmf mximke omyq mrfqd iadw."
+  },
+  {
+    "id": "caesar-1",
+    "plaintext": "Learning a new skill takes patience more than talent. Most people give up when progress feels slow, but the ones who keep practicing a little every day usually end up surprised by how far they have come. Writing down what you learned, checking your mistakes, and trying again the next morning is a simple habit, yet it is the habit that separates beginners from people who truly understand their craft and can explain it clearly to others.",
+    "key": 17,
+    "ciphertext": "Cvriezex r evn jbzcc krbvj grkzvetv dfiv kyre krcvek. Dfjk gvfgcv xzmv lg nyve gifxivjj wvvcj jcfn, slk kyv fevj nyf bvvg girtkztzex r czkkcv vmvip urp ljlrccp veu lg jligizjvu sp yfn wri kyvp yrmv tfdv. Nizkzex ufne nyrk pfl cvrievu, tyvtbzex pfli dzjkrbvj, reu kipzex rxrze kyv evok dfiezex zj r jzdgcv yrszk, pvk zk zj kyv yrszk kyrk jvgrirkvj svxzeevij wifd gvfgcv nyf kilcp leuvijkreu kyvzi tirwk reu tre vogcrze zk tcvricp kf fkyvij."
+  },
+  {
+    "id": "caesar-2",
+    "plaintext": "The library at the edge of town had been closed for years when a group of volunteers decided to bring it back to life. They repaired the windows, sorted thousands of donated books, and painted the reading room a warm yellow color. On the first open day, children ran between the shelves while their parents signed up for library cards, and the oldest volunteer said it was the happiest afternoon she could remember in a very long time.",
+    "key": 22,
+    "ciphertext": "Pda hexnwnu wp pda azca kb pksj dwz xaaj yhkoaz bkn uawno sdaj w cnkql kb rkhqjpaano zayezaz pk xnejc ep xwyg pk heba. Pdau nalwenaz pda sejzkso, oknpaz pdkqowjzo kb zkjwpaz xkkgo, wjz lwejpaz pda nawzejc nkki w swni uahhks ykhkn. Kj pda benop klaj zwu, ydehznaj nwj xapsaaj pda odahrao sdeha pdaen lwnajpo oecjaz ql bkn hexnwnu ywnzo, wjz pda khzaop rkhqjpaan owez ep swo pda dwlleaop wbpanjkkj oda ykqhz naiaixan ej w ranu hkjc peia."
+  }
+]

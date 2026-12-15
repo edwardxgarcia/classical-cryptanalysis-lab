@@ -1,0 +1,56 @@
+[
+  {
+    "id": "vigenere-0-k3",
+    "plaintext": "Every morning the small bakery on the corner opened its doors before sunrise. The owner believed that fresh bread was the best way to start a day, and the neighbors agreed. People lined up in the cold, talking quietly about the weather, their families, and the news. By eight o'clock the shelves were nearly empty, and the baker would smile, wipe the flour from his hands, and begin again for the afternoon crowd that always came after work.",
+    "key": "dpi",
+    "ciphertext": "Hkmun urgvlco wwm vbioa jdzmun wq iph rwucmu dxhcmg xbv swrga etnrgm vjvuxah. Iph deqtz ettltdhs bkpb igmvw jutig liv iph qmvi edn br hbdgb d sib, pvg iph cmlvpedzv poutmg. Emreth aqqtl xe qq iph rwos, bdaslco tjqhitb pjrjb wwm ztiwwmu, iphxz ipulaqhh, iqs bkt vhla. En mlvpw d'kodkn iph hphadhh ehgm qtiuag hbxwn, iqs bkt jdzmu lwxal vbqot, elem wwm iawxg nudu kxa kpvgh, iqs jhvqq podxv idz wwm dubhgvrdv fgwzs bkpb daedna fpuh pnwtz zdzn."
+  },
+  {
+    "id": "vigenere-0-k5",
+    "plaintext": "Every morning the small bakery on the corner opened its doors before sunrise. The owner believed that fresh bread was the best way to start a day, and the neighbors agreed. People lined up in the cold, talking quietly about the weather, their families, and the news. By eight o'clock the shelves were nearly empty, and the baker would smile, wipe the flour from his hands, and begin again for the afternoon crowd that always came after work.",
+    "key": "qqukr",
+    "ciphertext": "Ulybp celxzdw nrv icuvc rqeoio eh dyu sibeuh izvdux ski tiyii rypfhu meehymo. Kxu igeuh vocyupou jxud whumr shuun nqi nrv rumd nqo ny jjqld r tqs, ket jbo euyarsehm kxhuyn. Guejvv byhou kf cx kxu wyct, juvbyda alyunvp qriek jxy gvqjboi, jxysi vqgscyum, ket jbo eumm. Lp uyark e'sfyta jbo jxuffvi mybv duubco ugzko, qhn kxu vkbuh qylbt mwzbu, qsgu jbo wbeob wheg rzi xuxui, qhn suwcx rwqcx weh nrv qvnoideix theqn kxqn kcmqsc tqcy kwjul gfha."
+  },
+  {
+    "id": "vigenere-0-k7",
+    "plaintext": "Every morning the small bakery on the corner opened its doors before sunrise. The owner believed that fresh bread was the best way to start a day, and the neighbors agreed. People lined up in the cold, talking quietly about the weather, their families, and the news. By eight o'clock the shelves were nearly empty, and the baker would smile, wipe the flour from his hands, and begin again for the afternoon crowd that always came after work.",
+    "key": "ueyhcri",
+    "ciphertext": "Yzcya dwlrgui kpy wkhnc juocya fv nlc jqivyv mwgemx mrz ffwlw zlhfzy wsutzay. Xfl qnvyv zlnzmpib ajrb zvczj szyeb dcj bbi zluk euc rv ukilx y kcp, ihh rog emckfiqia ukplgu. Xysnsg cqhib br zv nlc jqcl, nejrkeo kyglvcg ufmbv kpy achvyml, xflki nuqgskva, urb ajv vyaq. Ia vqalr v'ecwwo rog jpyptlu nmli llcits ikwvp, ihh rog sieip dqltx wkpnv, ectc ajv nfssy hiwg lgz jrvxw, yuf smaml hirqh jmy vym ujrltewir ayqnl nlya cceucq jcdm ujrlt nwlo."
+  },
+  {
+    "id": "vigenere-1-k3",
+    "plaintext": "Learning a new skill takes patience more than talent. Most people give up when progress feels slow, but the ones who keep practicing a little every day usually end up surprised by how far they have come. Writing down what you learned, checking your mistakes, and trying again the next morning is a simple habit, yet it is the habit that separates beginners from people who truly understand their craft and can explain it clearly to others.",
+    "key": "bws",
+    "ciphertext": "Massjaoc s oao tgamh lbgwt lsuewoyw nkjf pzbj lbhwop. Epol qagqhw henf qh xdwo ljpcjfok gawmo kmko, cql udw pjwt szp gwfl hswuueujjy b haupdf anfnq ewq vombhdz afe qh tqjqnatav cu zps xbn liaq iwnf ygna. Oseljjy ekoo szbp qpq dfwjoav, ddwdgaoc qpqj nekuwcfo, soz lsuaoc shwao pzf jwyp epnfjjy jo s teeqhw iwtjp, qfp au ek udw iwtjp liwl tahbnsuak cayjjffnk gngn lwpldf szp pjvhq vjvfnkuwfe pzfej dnsgp soz ubj wyldbef jp umasshq uk gudwso."
+  },
+  {
+    "id": "vigenere-1-k5",
+    "plaintext": "Learning a new skill takes patience more than talent. Most people give up when progress feels slow, but the ones who keep practicing a little every day usually end up surprised by how far they have come. Writing down what you learned, checking your mistakes, and trying again the next morning is a simple habit, yet it is the habit that separates beginners from people who truly understand their craft and can explain it clearly to others.",
+    "key": "giwom",
+    "ciphertext": "Rmwfzovc o zke oyurt powka lofomjqq swns fnij hmrmjh. Yuap dquxhs soda ib cpab bxwcfqya bsqra ozac, jqh fnm kbqy edc wkml ddgkpwoovc o xobpzq kdafk jiu ieaihzk kvz ib ycnddoaar ne pkk rgz pvqe pwjq iwis. Ixqpwzm lkkz cpwh kuc hsmxvar, onmyyuto ucgx uegfgsag, mtl pfkovc osgqj htk valf swnbuto eg m yqidxk pwpuz, gah uz qo htk pwpuz bdof ymlodgbag nkoebzkzo tduu lsavta ktu bnixe cjrqxapozj bdsux knorz ijr ogv albrieb uz khsmxtu ha ubdsdy."
+  },
+  {
+    "id": "vigenere-1-k7",
+    "plaintext": "Learning a new skill takes patience more than talent. Most people give up when progress feels slow, but the ones who keep practicing a little every day usually end up surprised by how far they have come. Writing down what you learned, checking your mistakes, and trying again the next morning is a simple habit, yet it is the habit that separates beginners from people who truly understand their craft and can explain it clearly to others.",
+    "key": "vesolcz",
+    "ciphertext": "Gisfykmb e fsh ujdpd hlmdn tshtgmxi eccg scef hlndix. Ecdv ozshzp ihqi md hjdi tjcrtdnw xspnr npgk, mws olw cygr rlg ypgo kvsqekbdry o wksopw sggqt hsm futvpdm ppc pt kicrqdwwr ma gja xoc vgzc zogg bjqw. Kcksdry rzym rlsh jqt gisfygc, xlwqvkmb cgic ohnxsypu, zih lfjkmb eyotp sci fsiv ljvfwyi hn e kwxrkz lsptv, xzx ah tu sci zomks olsh dgovvshpu azkabygqn jjcx rdjtds hjn ovmzj wmyijgecmy xzstt bmexh lpc xef sirkvmf we ekzejzj vn jxzscu."
+  },
+  {
+    "id": "vigenere-2-k3",
+    "plaintext": "The library at the edge of town had been closed for years when a group of volunteers decided to bring it back to life. They repaired the windows, sorted thousands of donated books, and painted the reading room a warm yellow color. On the first open day, children ran between the shelves while their parents signed up for library cards, and the oldest volunteer said it was the happiest afternoon she could remember in a very long time.",
+    "key": "wce",
+    "ciphertext": "Pji hkfncvu cx pji afka qj pqaj jez diap ghqwaf jkt cacvo ylap e ctsqr sb xshwrpginu haemzgh pq fnkrc kx xcgg vs hkja. Vlaa vareetiz vla ymjfssu, wktxaf xdqyocrzu sb fsjcxaf fkqoo, crz reepxaf xdg vachepk nqsi c awtq ugphqa yqpkt. Sj vla hmnux krij feu, elenhngr ncr xgxsgij vla ulanzau adkpa vlakv lcvapxo umcpiz wt bqv hkfncvu eenfw, wph pji knhaux rqpqpxagv ocmz kx scw pji dctlkiov ebvinpskp wdg gkwpz tiigqxgv ep e rgvu nsji xeoi."
+  },
+  {
+    "id": "vigenere-2-k5",
+    "plaintext": "The library at the edge of town had been closed for years when a group of volunteers decided to bring it back to life. They repaired the windows, sorted thousands of donated books, and painted the reading room a warm yellow color. On the first open day, children ran between the shelves while their parents signed up for library cards, and the oldest volunteer said it was the happiest afternoon she could remember in a very long time.",
+    "key": "vliwb",
+    "ciphertext": "Osm hjwcinz ve bdf zooa pa ewso cll xfzy khpnpl bpm jmwsn hpao v rzkvk zn rpgfvpfzca zfxtlae oz jnjir qp cvns pp gtna. Ucpg nfklqnfy epa xdylkxn, dwnuzo bdppdijen zn zpilbae wzwgt, vyl lbdybae osm nfvoqjh mzwi b rlzi zzwtkx xztks. Jy bdf atzou jamj evj, kdjgozao mlv xfohmao osm oizwdat rsqhf osmes klzaood aehipl qq azz hjwcinz xlzzt, vyl piz ztzfne dkmpybafm diee de ewt osm dbkaqato lnpfmywko nsm yppwl nfhpuxfm tv w wzcg hpir benz."
+  },
+  {
+    "id": "vigenere-2-k7",
+    "plaintext": "The library at the edge of town had been closed for years when a group of volunteers decided to bring it back to life. They repaired the windows, sorted thousands of donated books, and painted the reading room a warm yellow color. On the first open day, children ran between the shelves while their parents signed up for library cards, and the oldest volunteer said it was the happiest afternoon she could remember in a very long time.",
+    "key": "icpjoby",
+    "ciphertext": "Bjt uwcpitn jh ufm gsps pd bqlw vbb jgtw qmmags ocs wmcgb kicv c vacvn wh kxzvlbgtag eckksnr um jtxwu jr jcrt hp jqht. Cvfw zgejwscl vwn kjllqlb, gppbgs cvpsaccmg pd lqcjhfb jqdtg, bll rprbucl vwn ffylkcp fpmu c ljfn wmnaxk dmtqg. Xb ufm hxagu mxgc moz, apkamffl zcc ksuumgc cvf qpgaest upkan hicqt ejfflbu hruocl we ocs jqdgjfz aitsb, oob bjt xzecav kxzvlbgta gbgl ki fot rpg wjdqgmui jtuczpdxb tfm eddze pmotvpfp qp p essw tqcp hjkm."
+  }
+]
