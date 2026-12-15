@@ -83,24 +83,47 @@ def vigenere_key_length_scores(ciphertext: str, max_len: int = 20) -> dict[int, 
     return scores
 
 
-def guess_vigenere_key_length(ciphertext: str, max_len: int = 20, ratio: float = 0.85) -> int:
-    """Pick the shortest key length that scores close to the best one.
-
-    Multiples of the real length (e.g. 10 or 15 for a 5-letter key) score about as
-    high as the real length, so the shortest strong candidate is the right one.
-    """
+def candidate_vigenere_key_lengths(ciphertext: str, max_len: int = 20, ratio: float = 0.85) -> list[int]:
+    """Key lengths whose columns look clearly English-like (within `ratio` of the best IoC)."""
     scores = vigenere_key_length_scores(ciphertext, max_len)
     best = max(scores.values())
-    return min(k for k, v in scores.items() if v >= ratio * best)
+    return sorted(k for k, v in scores.items() if v >= ratio * best)
+
+
+def _shrink_repeated_key(key):
+    """'abcabc' -> 'abc': a key that is a smaller key repeated decrypts identically."""
+    for size in range(1, len(key)):
+        if len(key) % size == 0 and key[:size] * (len(key) // size) == key:
+            return key[:size]
+    return key
+
+
+ENGLISH_CHI_LIMIT = 60.0  # real English text scored 14-30 in testing; wrong keys 100+
 
 
 def break_vigenere(ciphertext: str, max_len: int = 20) -> BreakResult:
-    """Find the key length, then solve each column as a separate Caesar cipher."""
-    k = guess_vigenere_key_length(ciphertext, max_len)
+    """Solve each strong key-length candidate, shortest first, and stop at the first
+    whose plaintext reads as English.
+
+    Two traps this avoids:
+    - IoC alone can be fooled: a key like "kraken" (k-r-a-k-e-n) makes length 3
+      look almost as good as the real length 6, so the plaintext must be checked too.
+    - Longer keys always fit the statistics better (fewer letters per column to
+      match), so comparing chi-squared ACROSS lengths favours wrong long keys.
+      Taking the shortest length that passes an absolute English test avoids that.
+    """
     letters = letters_only(ciphertext)
-    key = "".join(ALPHABET[break_caesar(letters[i::k]).key] for i in range(k))
-    pt = vigenere_decrypt(ciphertext, key)
-    return BreakResult(key=key, plaintext=pt, score=chi_squared(pt))
+    results = []
+    for k in candidate_vigenere_key_lengths(ciphertext, max_len):
+        key = _shrink_repeated_key(
+            "".join(ALPHABET[break_caesar(letters[i::k]).key] for i in range(k)))
+        pt = vigenere_decrypt(ciphertext, key)
+        res = BreakResult(key=key, plaintext=pt, score=chi_squared(pt))
+        if res.score <= ENGLISH_CHI_LIMIT:
+            return res
+        results.append(res)
+    # Nothing passed (e.g. very short text): fall back to the best-scoring attempt.
+    return min(results, key=lambda r: r.score)
 
 
 # ---------------------------------------------------------------- repeating-key XOR
@@ -161,4 +184,5 @@ def break_repeating_xor(data: bytes, max_len: int = 24, tolerance: float = 0.03)
         results[k] = BreakResult(key=key, plaintext=pt, score=_english_byte_score(pt) / len(pt))
     best = max(r.score for r in results.values())
     k = min(k for k, r in results.items() if r.score >= best * (1 - tolerance))
-    return results[k]
+    r = results[k]
+    return BreakResult(key=_shrink_repeated_key(r.key), plaintext=r.plaintext, score=r.score)

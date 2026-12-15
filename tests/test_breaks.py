@@ -57,3 +57,21 @@ def test_break_xor(v):
     r = break_repeating_xor(ct)
     assert r.key.hex() == v["key_hex"]
     assert verify_xor(ct, r.key, r.plaintext)
+
+
+# ---- regression: keys with repeated letters fooled the first key-length rule
+def test_vigenere_key_with_repeated_letters():
+    from cryptolab.corpus import TEXTS
+    ct = vigenere_encrypt(TEXTS[1], "kraken")
+    r = break_vigenere(ct)
+    assert r.key == "kraken"
+    assert verify_vigenere(ct, r.key, r.plaintext)
+
+
+# ---- verification must reject a self-consistent but wrong answer
+def test_verify_rejects_wrong_key():
+    from cryptolab.corpus import TEXTS
+    ct = vigenere_encrypt(TEXTS[1], "kraken")
+    wrong_pt = vigenere_decrypt(ct, "kra")
+    assert vigenere_encrypt(wrong_pt, "kra") == ct        # consistent...
+    assert not verify_vigenere(ct, "kra", wrong_pt)       # ...but rejected as not English
